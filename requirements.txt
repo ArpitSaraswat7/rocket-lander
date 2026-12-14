@@ -1,0 +1,6 @@
+# Python 3.11 recommended
+gymnasium[box2d]
+stable-baselines3
+tensorboard
+moviepy
+matplotlib

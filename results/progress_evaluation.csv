@@ -1,0 +1,11 @@
+episode,original_environment_reward,solved_200_or_more
+1,204.376,True
+2,245.599,True
+3,-67.658,False
+4,221.797,True
+5,215.324,True
+6,-74.206,False
+7,3.991,False
+8,234.827,True
+9,230.996,True
+10,225.765,True
